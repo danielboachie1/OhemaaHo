@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ohemaa Ho — Tropical Resort, Bar & Restaurant in Nsawam</title>
+  <meta name="description" content="Ohemaa Ho is Nsawam's premier tropical escape — bar, restaurant, hotel rooms, swimming pool, rooftop & event garden. Order, book and visit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============== NAVBAR ============== -->
+  <header id="navbar" class="navbar">
+    <nav class="container nav">
+      <a href="#top" class="brand">Ohemaa <span>Ho</span></a>
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#rooms">Stay</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:0594746841" class="btn btn-gold nav-cta">📞 059 474 6841</a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#experience">Experience</a>
+      <a href="#menu">Menu</a>
+      <a href="#rooms">Stay</a>
+      <a href="#events">Events</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:0594746841" class="btn btn-gold">Call 059 474 6841</a>
+    </div>
+  </header>
+
+  <!-- ============== HERO ============== -->
+  <section id="top" class="hero">
+    <img src="assets/hero.jpg" alt="Ohemaa Ho resort at sunset" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content reveal">
+      <div class="badge">★ A Tropical Sanctuary in Nsawam</div>
+      <h1>Where Nature <em>Whispers</em><br />& Luxury <i>Lives</i></h1>
+      <p class="hero-sub">Beneath decorated trees and starlit skies — discover Ghana's most refreshing escape. Bar, restaurant, hotel, pool & rooftop, all under one paradise.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-gold btn-lg">Order & Reserve</a>
+        <a href="#experience" class="btn btn-ghost btn-lg">Explore the Resort</a>
+      </div>
+      <p class="hero-loc">📍 1 Municipal Street, Duayeden, Nsawam</p>
+    </div>
+  </section>
+
+  <!-- ============== EXPERIENCE ============== -->
+  <section id="experience" class="section leaf-pattern">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">The Experience</p>
+        <h2>Six worlds. <em>One paradise.</em></h2>
+        <p class="lead">From morning swims to midnight cocktails, every corner of Ohemaa Ho is designed to refresh, indulge and inspire.</p>
+      </div>
+      <div class="exp-grid">
+        <article class="exp-card reveal"><img src="assets/bar.jpg" alt="The Bar" /><div class="exp-overlay"></div><div class="exp-text"><h3>The Bar</h3><p>Premium whisky, champagne, wines and signature cocktails poured under bamboo lights.</p></div></article>
+        <article class="exp-card tall reveal"><img src="assets/jollof.jpg" alt="Restaurant" /><div class="exp-overlay"></div><div class="exp-text"><h3>Restaurant</h3><p>Authentic Ghanaian jollof, fried rice, grills & continental favorites.</p></div></article>
+        <article class="exp-card reveal"><img src="assets/pool.jpg" alt="Swimming Pool" /><div class="exp-overlay"></div><div class="exp-text"><h3>Swimming Pool</h3><p>Crystal water, summer huts and an open party space framed by palms.</p></div></article>
+        <article class="exp-card reveal"><img src="assets/hotel.jpg" alt="The Hotel" /><div class="exp-overlay"></div><div class="exp-text"><h3>The Hotel</h3><p>Beautifully furnished rooms with everything you need to unwind.</p></div></article>
+        <article class="exp-card tall reveal"><img src="assets/rooftop.jpg" alt="Rooftop Bar" /><div class="exp-overlay"></div><div class="exp-text"><h3>Rooftop Bar</h3><p>Sunset views, string lights and the breeze. Pure golden hour energy.</p></div></article>
+        <article class="exp-card reveal"><img src="assets/events.jpg" alt="Events Garden" /><div class="exp-overlay"></div><div class="exp-text"><h3>Events Garden</h3><p>A vast tree-canopied space for weddings, parties & celebrations.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== MENU / ORDER ============== -->
+  <section id="menu" class="section section-dark">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-gold">Order Online</p>
+        <h2 class="light">Taste the <em>Ohemaa</em> table</h2>
+        <p class="lead light">Pick your favorites and we'll send your order straight to the kitchen.</p>
+        <div class="tabs" id="menu-tabs">
+          <button class="tab active" data-tag="All">All</button>
+          <button class="tab" data-tag="Restaurant">Restaurant</button>
+          <button class="tab" data-tag="Bar">Bar</button>
+        </div>
+      </div>
+      <div id="menu-grid" class="menu-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============== ROOMS ============== -->
+  <section id="rooms" class="section">
+    <div class="container rooms-grid">
+      <div class="rooms-image reveal">
+        <img src="assets/hotel.jpg" alt="Hotel room" />
+        <div class="price-badge">
+          <p class="big">From GHS 450</p>
+          <p>per night</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">Stay With Us</p>
+        <h2>Beautiful rooms. <em>Effortless rest.</em></h2>
+        <p class="lead">Sleep deeply in elegantly furnished rooms with everything you need. Wake up to birdsong, fresh breeze, and the scent of frangipani.</p>
+        <div class="features">
+          <div class="feat">🛏️ Plush king beds</div>
+          <div class="feat">📶 High-speed Wi-Fi</div>
+          <div class="feat">🛁 Private bath</div>
+          <div class="feat">☕ In-room amenities</div>
+        </div>
+        <a href="https://wa.me/233594746841?text=Hello%20Ohemaa%20Ho%2C%20I%27d%20like%20to%20book%20a%20room." target="_blank" rel="noopener" class="btn btn-jungle btn-lg">Book a Room</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== EVENTS ============== -->
+  <section id="events" class="section events">
+    <img src="assets/events.jpg" alt="" class="events-bg" />
+    <div class="events-overlay"></div>
+    <div class="container events-content">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-gold">Events & Celebrations</p>
+        <h2 class="light">Make memories <em>under the trees.</em></h2>
+        <p class="lead light">A vast outdoor space wrapped in fairy-lit canopies — perfect for weddings, parties and unforgettable gatherings.</p>
+      </div>
+      <div class="event-pills">
+        <span>Weddings</span><span>Corporate Retreats</span><span>Birthday Parties</span>
+        <span>Pool Parties</span><span>Photo Shoots</span><span>Private Dinners</span>
+      </div>
+      <div class="center"><a href="tel:0594746841" class="btn btn-gold btn-lg">Plan Your Event</a></div>
+    </div>
+  </section>
+
+  <!-- ============== FAQ ============== -->
+  <section id="faq" class="section leaf-pattern">
+    <div class="container faq-wrap">
+      <div class="section-head">
+        <p class="eyebrow">Good to Know</p>
+        <h2>Frequently asked <em>questions</em></h2>
+      </div>
+      <div class="faq" id="faq-list">
+        <details><summary>Where is Ohemaa Ho located?</summary><p>We're at 1 Municipal Street, Duayeden, Nsawam — a peaceful escape just outside the city.</p></details>
+        <details><summary>What are your opening hours?</summary><p>We're open daily and close at 1 AM. Hours may shift slightly on public holidays.</p></details>
+        <details><summary>Can I order food for takeaway or delivery?</summary><p>Yes! Place your order through our online menu or send us a WhatsApp message and we'll arrange takeaway.</p></details>
+        <details><summary>Do you host weddings and private events?</summary><p>Absolutely — our tree-lit garden and pool deck host weddings, birthdays, corporate retreats and more. Call 059 474 6841 to plan.</p></details>
+        <details><summary>Is the swimming pool open to non-guests?</summary><p>Yes, the pool and rooftop bar are open to walk-in guests. Day-use packages are available.</p></details>
+        <details><summary>How do I make a hotel reservation?</summary><p>Tap any 'Book a Room' button or message us on WhatsApp. We'll confirm availability instantly.</p></details>
+        <details><summary>Do you accept card payments?</summary><p>Yes, we accept cash, mobile money and major cards.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CONTACT ============== -->
+  <section id="contact" class="section section-jungle">
+    <div class="container contact-grid">
+      <div>
+        <p class="eyebrow eyebrow-gold">Visit Us</p>
+        <h2 class="light">Come breathe with us in <em>Nsawam.</em></h2>
+        <p class="lead light">Whether it's a quiet dinner, a sunset cocktail or a full celebration — we're ready to host you.</p>
+        <div class="contact-list">
+          <a href="tel:0594746841" class="contact-item"><span class="ico">📞</span><div><small>Call</small><p>059 474 6841</p></div></a>
+          <a href="https://wa.me/233594746841" target="_blank" rel="noopener" class="contact-item"><span class="ico">💬</span><div><small>WhatsApp</small><p>Chat with us instantly</p></div></a>
+          <div class="contact-item"><span class="ico">📍</span><div><small>Find us</small><p>1 Municipal Street, Duayeden, Nsawam</p></div></div>
+          <div class="contact-item"><span class="ico">🕐</span><div><small>Hours</small><p>Open daily · Closes 1 AM</p></div></div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe title="Ohemaa Ho location" src="https://www.google.com/maps?q=Ohemaa+Ho+Nsawam&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <p class="brand">Ohemaa <span>Ho</span></p>
+      <p class="copy">© <span id="year"></span> Ohemaa Ho · Nsawam, Ghana · 059 474 6841</p>
+    </div>
+  </footer>
+
+  <!-- ============== FLOATING CONTACT ============== -->
+  <div class="float-contact">
+    <a href="https://wa.me/233594746841?text=Hello%20Ohemaa%20Ho%2C%20I%27d%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener" class="float-btn float-wa" aria-label="WhatsApp">💬</a>
+    <a href="tel:0594746841" class="float-btn float-call" aria-label="Call">📞</a>
+  </div>
+
+  <!-- ============== CART BUBBLE + DRAWER ============== -->
+  <button id="cart-bubble" class="cart-bubble" hidden>🛍️ <span id="cart-count">0</span> · GHS <span id="cart-total">0</span></button>
+  <div id="cart-overlay" class="cart-overlay" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer" hidden>
+    <div class="drawer-head">
+      <h3>Your Order</h3>
+      <button id="cart-close" aria-label="Close">✕</button>
+    </div>
+    <div id="cart-items" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div class="total-row"><span>Total</span><strong>GHS <span id="drawer-total">0</span></strong></div>
+      <button id="send-order" class="btn btn-jungle btn-block">Send order via WhatsApp</button>
+      <p class="muted center small">Or call us at 059 474 6841</p>
+    </div>
+  </aside>
+<!-- 0544935800 -->
+
+  <script src="script.js"></script>
+</body>
+</html>
