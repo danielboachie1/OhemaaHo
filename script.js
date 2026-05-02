@@ -13,8 +13,8 @@ const MENU = [
   { id: "2", name: "Seafood Fried Rice",     price: 95, img: "assets/friedrice.jpg", tag: "Restaurant", desc: "Wok-tossed rice with shrimp, chicken & garden veg." },
   { id: "3", name: "Grilled Tilapia & Banku",price: 110,img: "assets/tilapia.jpg",   tag: "Restaurant", desc: "Charcoal-grilled tilapia, banku, fresh pepper sauce." },
   { id: "4", name: "Ohemaa Sunset",          price: 55, img: "assets/cocktail.jpg",  tag: "Bar",        desc: "Signature rum cocktail, citrus, hibiscus, gold rim." },
-  { id: "5", name: "Champagne Flute",        price: 80, img: "assets/cocktail.jpg",  tag: "Bar",        desc: "Chilled bubbles, perfectly poured." },
-  { id: "6", name: "Premium Whisky 30ml",    price: 60, img: "assets/cocktail.jpg",  tag: "Bar",        desc: "Hand-picked single malts, neat or on the rocks." },
+  { id: "5", name: "Champagne Flute",        price: 80, img: "assets/champagne.jpg",  tag: "Bar",        desc: "Chilled bubbles, perfectly poured." },
+  { id: "6", name: "Premium Whisky 30ml",    price: 60, img: "assets/whisky.jpg",  tag: "Bar",        desc: "Hand-picked single malts, neat or on the rocks." },
 ];
 
 let activeTag = "All";
